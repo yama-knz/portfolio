@@ -1,0 +1,45 @@
+.sobre {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 64px;
+  padding: 100px 0;
+  border-top: 1px solid var(--border);
+  text-align: left;
+}
+
+.sobre-titulo span {
+  color: var(--accent);
+  font-size: 0.85rem;
+  letter-spacing: 3px;
+}
+
+.sobre-titulo h2 {
+  color: var(--text-h);
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: -1px;
+  margin: 12px 0;
+}
+
+.sobre-conteudo {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.sobre-conteudo p {
+  color: var(--text);
+  font-size: 1.125rem;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .sobre {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 64px 0;
+  }
+
+  .sobre-conteudo p {
+    font-size: 1rem;
+  }
+}
