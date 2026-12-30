@@ -23,26 +23,12 @@ function Apresentacao() {
                 </p>
 
                 <div className="botoes">
-                    <a href="#projetos" className="botao-principal">
-                        Ver projetos
+                    <a href="#contato" className="botao-principal">
+                        Entre em contato
                     </a>
 
-                    <a
-                        href="https://github.com/yama-knz"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="botao-secundario"
-                    >
-                        GitHub
-                    </a>
-
-                    <a
-                        href="https://linkedin.com/in/yamakenzodev/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="botao-secundario"
-                    >
-                        LinkedIn
+                    <a href="#sobre" className="botao-secundario">
+                        Saiba mais
                     </a>
                 </div>
             </div>
