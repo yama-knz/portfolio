@@ -57,6 +57,11 @@ function Sobre() {
       <div className="sobre-titulo">
         <span>MINHA TRAJETÓRIA</span>
         <h2>Sobre mim</h2>
+        <img
+          src="/igor-kenzo.png"
+          alt="Igor Kenzo Yamamoto"
+          className="sobre-foto"
+        />
       </div>
 
       <div className="sobre-conteudo">

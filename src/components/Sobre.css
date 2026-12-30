@@ -43,3 +43,25 @@
     font-size: 1rem;
   }
 }
+
+.sobre-titulo {
+  min-width: 0;
+}
+
+.sobre-foto {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  margin-top: 24px;
+  border-radius: 16px;
+  border: 2px solid var(--accent);
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .sobre-foto {
+    max-width: 250px;
+    margin: 24px auto 0;
+  }
+}
