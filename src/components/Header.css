@@ -26,3 +26,24 @@ header nav {
   align-items: center;
   gap: 32px;
 }
+
+/* Responsividade para celulares */
+@media (max-width: 480px) {
+  header {
+    justify-content: center;
+    padding: 16px 12px;
+  }
+
+  header nav {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+    min-width: 0;
+  }
+
+  header nav a {
+    font-size: 0.875rem;
+    white-space: nowrap;
+  }
+}
